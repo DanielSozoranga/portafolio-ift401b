@@ -1,0 +1,38 @@
+
+
+  █ THRESHOLDS 
+
+    http_req_duration
+    ✓ 'p(95)<500' p(95)=69.31ms
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 5062    42.09034/s
+    checks_succeeded...: 100.00% 5062 out of 5062
+    checks_failed......: 0.00%   0 out of 5062
+
+    ✓ catalogo responde 200
+    ✓ checkout responde 200
+
+    HTTP
+    http_req_duration..............: avg=34.69ms min=10.43ms med=41.47ms max=146.84ms p(90)=66.21ms p(95)=69.31ms
+      { expected_response:true }...: avg=34.69ms min=10.43ms med=41.47ms max=146.84ms p(90)=66.21ms p(95)=69.31ms
+    http_req_failed................: 0.00%  0 out of 5062
+    http_reqs......................: 5062   42.09034/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.07s   min=1.05s   med=1.07s   max=1.18s    p(90)=1.08s   p(95)=1.08s  
+    iterations.....................: 2531   21.04517/s
+    vus............................: 2      min=1         max=50
+    vus_max........................: 50     min=50        max=50
+
+    NETWORK
+    data_received..................: 5.6 MB 47 kB/s
+    data_sent......................: 666 kB 5.5 kB/s
+
+
+
