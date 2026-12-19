@@ -26,7 +26,7 @@ Aprendimos a diseñar pruebas con técnica, a encontrar y explicar defectos (com
 ## Evidencia técnica
 
 - Pipeline: [GitHub Actions de sistema-citas-auditoria](https://github.com/DanielSozoranga/sistema-citas-auditoria/actions) (workflow `CI`: compila, corre estilo y pruebas, SpotBugs, cobertura y mutación con PIT)
-- Reporte de cobertura: JaCoCo y PIT se generan en cada ejecución del pipeline y se guardan como artefacto `reportes` ([ver ejecuciones](https://github.com/DanielSozoranga/sistema-citas-auditoria/actions)).
+- Reporte de cobertura: JaCoCo y PIT se generan en cada ejecución del pipeline y se guardan como artefacto `reportes` (237 KB). Captura de la última ejecución exitosa: [evidencia/pipeline_ci_reportes.jpg](evidencia/pipeline_ci_reportes.jpg) · [ver la ejecución](https://github.com/DanielSozoranga/sistema-citas-auditoria/actions/runs/47461136360).
 
 ## Lecciones aprendidas
 
