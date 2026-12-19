@@ -17,7 +17,7 @@ Aprendimos a diseñar pruebas con técnica, a encontrar y explicar defectos (com
 | 5 | Mutation testing | Puntuación de mutación | [sistema-citas-auditoria](https://github.com/DanielSozoranga/sistema-citas-auditoria) (PIT) · [auditoria_ia_mccabe](https://github.com/DanielSozoranga/auditoria_ia_mccabe) (Stryker) |
 | 6 | Laboratorio de regresión móvil | Appium, matriz de compatibilidad | [regresion-mercamovil](https://github.com/DanielSozoranga/regresion-mercamovil) |
 | 7 | Auditoría de ReservaLab | WCAG, OWASP, SRE | [aseguramiento-calidad-software](https://github.com/DanielSozoranga/aseguramiento-calidad-software/tree/main/clase16) (`clase16/INFORME_AUDITORIA.md`) |
-| 8 | Plan de pruebas y matriz de riesgos | IEEE 829 / ISO 29119, RBT | No hay documento aparte; la matriz de riesgos (probabilidad × impacto) se aplicó y ajustó en [R1](trabajos/r1.md) |
+| 8 | Plan de pruebas y matriz de riesgos | IEEE 829 / ISO 29119, RBT | Matriz de riesgos del Taller 9 (documento original no incluido); adaptada y ajustada al sistema de citas en [R1](trabajos/r1.md) |
 | 9 | R1 · Testing exploratorio | Charters, SBTM | [trabajos/r1.md](trabajos/r1.md) |
 | 10 | Flujo de datos | Pares def-uso, todos-los-usos | [trabajos/flujo_datos.md](trabajos/flujo_datos.md) |
 | 11 | R2 · Ejecución simbólica | Condición de camino, factibilidad | [trabajos/r2.md](trabajos/r2.md) |
